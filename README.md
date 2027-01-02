@@ -13,3 +13,11 @@ One HTML file. No downloads, no accounts, no tracking. All drawings are SVG and 
 The idea and direction were developed with Claude. ChatGPT wrote the code, art and sound.
 
 Copyright 2026 Draft & Data Studio. All rights reserved.
+
+## Tests
+
+```
+node --test tests/logic.test.cjs
+```
+
+Eight checks of the puzzle rules: change always adds up, First Shift can be finished, and 120 days of daily puzzles each have a perfect plan. They also run on GitHub for every push and pull request.
